@@ -39,7 +39,7 @@ import base64
 from sagemaker.serializers import IdentitySerializer
 from sagemaker.predictor import Predictor
 
-# Fill this in with the name of your deployed model
+#Deployed model
 ENDPOINT = "image-classification-2025-08-21-10-26-53-317"
 
 def lambda_handler(event, context):
